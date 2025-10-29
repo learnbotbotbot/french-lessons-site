@@ -1,0 +1,99 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="French Learning Tools">
+  <main class="max-w-6xl mx-auto px-4 py-12">
+    <div class="text-center mb-12">
+      <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+        Interactive Learning Tools
+      </h1>
+      <p class="text-xl text-gray-600">
+        Fun and engaging ways to practice your French
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+      <!-- Quiz Game -->
+      <a href="/tools/quiz" class="group block">
+        <div class="bg-gradient-to-br from-blue-500 to-indigo-600 rounded-2xl shadow-xl p-8 transform transition-all hover:scale-105 hover:shadow-2xl">
+          <div class="text-6xl mb-4">📝</div>
+          <h2 class="text-2xl font-bold text-white mb-2">French Quiz</h2>
+          <p class="text-blue-100">
+            Test your knowledge with interactive quizzes and track your scores
+          </p>
+        </div>
+      </a>
+
+      <!-- Verb Conjugator -->
+      <a href="/tools/verbs" class="group block">
+        <div class="bg-gradient-to-br from-purple-500 to-pink-600 rounded-2xl shadow-xl p-8 transform transition-all hover:scale-105 hover:shadow-2xl">
+          <div class="text-6xl mb-4">✍️</div>
+          <h2 class="text-2xl font-bold text-white mb-2">Verb Conjugator</h2>
+          <p class="text-purple-100">
+            Master French verb conjugations with practice exercises
+          </p>
+        </div>
+      </a>
+
+      <!-- Pronunciation Practice -->
+      <a href="/tools/pronunciation" class="group block">
+        <div class="bg-gradient-to-br from-pink-500 to-red-600 rounded-2xl shadow-xl p-8 transform transition-all hover:scale-105 hover:shadow-2xl">
+          <div class="text-6xl mb-4">🗣️</div>
+          <h2 class="text-2xl font-bold text-white mb-2">Pronunciation Practice</h2>
+          <p class="text-pink-100">
+            Learn correct pronunciation with flashcards and phonetic guides
+          </p>
+        </div>
+      </a>
+
+      <!-- Memory Game -->
+      <a href="/tools/memory" class="group block">
+        <div class="bg-gradient-to-br from-green-500 to-emerald-600 rounded-2xl shadow-xl p-8 transform transition-all hover:scale-105 hover:shadow-2xl">
+          <div class="text-6xl mb-4">🎮</div>
+          <h2 class="text-2xl font-bold text-white mb-2">Memory Game</h2>
+          <p class="text-green-100">
+            Match French words with English translations in this fun game
+          </p>
+        </div>
+      </a>
+
+      <!-- Phrase Generator -->
+      <a href="/tools/phrases" class="group block">
+        <div class="bg-gradient-to-br from-yellow-500 to-orange-600 rounded-2xl shadow-xl p-8 transform transition-all hover:scale-105 hover:shadow-2xl">
+          <div class="text-6xl mb-4">💬</div>
+          <h2 class="text-2xl font-bold text-white mb-2">Phrase Generator</h2>
+          <p class="text-yellow-100">
+            Discover new French expressions and idioms daily
+          </p>
+        </div>
+      </a>
+
+      <!-- Accent Keyboard -->
+      <a href="/tools/keyboard" class="group block">
+        <div class="bg-gradient-to-br from-cyan-500 to-blue-600 rounded-2xl shadow-xl p-8 transform transition-all hover:scale-105 hover:shadow-2xl">
+          <div class="text-6xl mb-4">⌨️</div>
+          <h2 class="text-2xl font-bold text-white mb-2">Accent Keyboard</h2>
+          <p class="text-cyan-100">
+            Easily type French accent characters and special letters
+          </p>
+        </div>
+      </a>
+    </div>
+
+    <!-- Progress Tracker CTA -->
+    <div class="bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 rounded-2xl shadow-2xl p-8 text-center">
+      <div class="text-6xl mb-4">📊</div>
+      <h2 class="text-3xl font-bold text-white mb-4">Track Your Progress</h2>
+      <p class="text-xl text-white/90 mb-6">
+        Monitor your learning journey, unlock achievements, and maintain your streak
+      </p>
+      <a
+        href="/tools/progress"
+        class="inline-block px-8 py-4 bg-white text-indigo-600 font-bold text-lg rounded-lg hover:bg-gray-100 transition-colors shadow-lg"
+      >
+        View Your Progress
+      </a>
+    </div>
+  </main>
+</Layout>

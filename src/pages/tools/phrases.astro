@@ -1,0 +1,15 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PhraseGenerator from '../../components/PhraseGenerator';
+---
+
+<Layout title="Phrase Generator">
+  <main class="py-12 px-4">
+    <div class="mb-6 text-center">
+      <a href="/tools" class="text-indigo-600 hover:text-indigo-700 font-medium">
+        ← Back to Tools
+      </a>
+    </div>
+    <PhraseGenerator client:load />
+  </main>
+</Layout>

@@ -1,0 +1,15 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import ProgressTracker from '../../components/ProgressTracker';
+---
+
+<Layout title="Progress Tracker">
+  <main class="py-12 px-4">
+    <div class="mb-6 text-center">
+      <a href="/tools" class="text-indigo-600 hover:text-indigo-700 font-medium">
+        ← Back to Tools
+      </a>
+    </div>
+    <ProgressTracker client:load />
+  </main>
+</Layout>
